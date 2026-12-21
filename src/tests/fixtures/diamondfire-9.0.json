@@ -1,0 +1,692 @@
+{
+  "source": "https://github.com/NineOfGaming/df-info/blob/9.0/actiondump/actiondump_plain.json",
+  "patch": "9.0",
+  "versions": {
+    "bucket_var": 0,
+    "var": 0,
+    "num": 0,
+    "txt": 0,
+    "comp": 0,
+    "loc": 0,
+    "r_loc": 0,
+    "vec": 0,
+    "part": 1,
+    "snd": 1,
+    "pot": 1,
+    "item": 0,
+    "g_val": 0,
+    "bl_tag": 0,
+    "pn_el": 0,
+    "hint": 0
+  },
+  "blocks": {
+    "if_entity": "IF ENTITY",
+    "control": "CONTROL",
+    "player_action": "PLAYER ACTION",
+    "event": "PLAYER EVENT",
+    "process": "PROCESS",
+    "start_process": "START PROCESS",
+    "else": "ELSE",
+    "entity_event": "ENTITY EVENT",
+    "set_var": "SET VARIABLE",
+    "func": "FUNCTION",
+    "call_func": "CALL FUNCTION",
+    "entity_action": "ENTITY ACTION",
+    "game_event": "GAME EVENT",
+    "game_action": "GAME ACTION",
+    "if_player": "IF PLAYER",
+    "if_var": "IF VARIABLE",
+    "repeat": "REPEAT",
+    "select_obj": "SELECT OBJECT",
+    "if_game": "IF GAME"
+  },
+  "actions": {
+    "call_func:dynamic": {
+      "tags": []
+    },
+    "control:PrintDebug": {
+      "tags": [
+        {
+          "name": "Permission",
+          "slot": 22,
+          "defaultOption": "Developer",
+          "options": ["Owner", "Developer", "Builder", "Developer or builder", "Whitelisted", "All"]
+        },
+        {
+          "name": "Text Value Merging",
+          "slot": 23,
+          "defaultOption": "Add Spaces",
+          "options": ["Add Spaces", "No Spaces"]
+        },
+        {
+          "name": "Highlighting",
+          "slot": 24,
+          "defaultOption": "None",
+          "options": ["None", "Error", "Warning", "Other"]
+        },
+        {
+          "name": "Sound",
+          "slot": 25,
+          "defaultOption": "Default",
+          "options": ["None", "Default", "Success", "Error", "Warning", "LagSlayer"]
+        },
+        {
+          "name": "Message Style",
+          "slot": 26,
+          "defaultOption": "Debug",
+          "options": ["Custom", "Debug", "Error", "Warning", "Info", "LagSlayer"]
+        }
+      ]
+    },
+    "control:Return": {
+      "tags": []
+    },
+    "control:Skip": {
+      "tags": []
+    },
+    "entity_action:BDisplayBlock": {
+      "tags": []
+    },
+    "entity_action:DispInterpolation": {
+      "tags": []
+    },
+    "entity_action:DispTPDuration": {
+      "tags": []
+    },
+    "entity_action:DisplayBillboard": {
+      "tags": [
+        {
+          "name": "Billboard Type",
+          "slot": 26,
+          "defaultOption": "Fixed",
+          "options": ["Fixed", "Vertical", "Horizontal", "Center"]
+        }
+      ]
+    },
+    "entity_action:DisplayBrightness": {
+      "tags": []
+    },
+    "entity_action:DisplayCullingSize": {
+      "tags": []
+    },
+    "entity_action:DisplayGlowColor": {
+      "tags": []
+    },
+    "entity_action:DisplayMatrix": {
+      "tags": []
+    },
+    "entity_action:DisplayScale": {
+      "tags": []
+    },
+    "entity_action:DisplayShadow": {
+      "tags": []
+    },
+    "entity_action:DisplayViewRange": {
+      "tags": []
+    },
+    "entity_action:GetCustomTag": {
+      "tags": []
+    },
+    "entity_action:IDisplayItem": {
+      "tags": []
+    },
+    "entity_action:IDisplayModelType": {
+      "tags": [
+        {
+          "name": "Model Type",
+          "slot": 26,
+          "defaultOption": "None",
+          "options": [
+            "None",
+            "First Person Left Hand",
+            "First Person Right Hand",
+            "Third Person Left Hand",
+            "Third Person Right Hand",
+            "Head",
+            "GUI",
+            "Ground",
+            "Fixed"
+          ]
+        }
+      ]
+    },
+    "entity_action:InteractResponse": {
+      "tags": [
+        {
+          "name": "Responsive",
+          "slot": 26,
+          "defaultOption": "Enable",
+          "options": ["Enable", "Disable"]
+        }
+      ]
+    },
+    "entity_action:Remove": {
+      "tags": []
+    },
+    "entity_action:SetCustomTag": {
+      "tags": []
+    },
+    "entity_action:SetGlowing": {
+      "tags": [
+        {
+          "name": "Glowing",
+          "slot": 26,
+          "defaultOption": "Enable",
+          "options": ["Enable", "Disable"]
+        }
+      ]
+    },
+    "entity_action:TDispBackground": {
+      "tags": []
+    },
+    "entity_action:TDisplayAlign": {
+      "tags": [
+        {
+          "name": "Text Alignment",
+          "slot": 26,
+          "defaultOption": "Center",
+          "options": ["Center", "Left", "Right"]
+        }
+      ]
+    },
+    "entity_action:TDisplayLineWidth": {
+      "tags": []
+    },
+    "entity_action:TDisplayOpacity": {
+      "tags": []
+    },
+    "entity_action:TDisplaySeeThru": {
+      "tags": [
+        {
+          "name": "See-through",
+          "slot": 26,
+          "defaultOption": "Enable",
+          "options": ["Enable", "Disable"]
+        }
+      ]
+    },
+    "entity_action:TDisplayShadow": {
+      "tags": [
+        {
+          "name": "Text Shadow",
+          "slot": 26,
+          "defaultOption": "Enable",
+          "options": ["Enable", "Disable"]
+        }
+      ]
+    },
+    "entity_action:TDisplayText": {
+      "tags": [
+        {
+          "name": "Text Value Merging",
+          "slot": 26,
+          "defaultOption": "No spaces",
+          "options": ["Add spaces", "No spaces"]
+        },
+        {
+          "name": "Inherit Styles",
+          "slot": 25,
+          "defaultOption": "True",
+          "options": ["True", "False"]
+        }
+      ]
+    },
+    "entity_action:Teleport": {
+      "tags": [
+        {
+          "name": "Keep Current Rotation",
+          "slot": 26,
+          "defaultOption": "False",
+          "options": ["True", "False"]
+        }
+      ]
+    },
+    "func:dynamic": {
+      "tags": [
+        {
+          "name": "Is Hidden",
+          "slot": 26,
+          "defaultOption": "False",
+          "options": ["True", "False"]
+        }
+      ]
+    },
+    "game_action:SpawnBlockDisp": {
+      "tags": []
+    },
+    "game_action:SpawnInteraction": {
+      "tags": [
+        {
+          "name": "Responsive",
+          "slot": 26,
+          "defaultOption": "Disable",
+          "options": ["Enable", "Disable"]
+        }
+      ]
+    },
+    "game_action:SpawnItemDisp": {
+      "tags": []
+    },
+    "game_action:SpawnTextDisplay": {
+      "tags": [
+        {
+          "name": "Text Value Merging",
+          "slot": 26,
+          "defaultOption": "No spaces",
+          "options": ["Add spaces", "No spaces"]
+        },
+        {
+          "name": "Inherit Styles",
+          "slot": 25,
+          "defaultOption": "True",
+          "options": ["True", "False"]
+        }
+      ]
+    },
+    "if_var:!=": {
+      "tags": []
+    },
+    "if_var:=": {
+      "tags": []
+    },
+    "if_var:DictHasKey": {
+      "tags": []
+    },
+    "if_var:DictHasKeys": {
+      "tags": [
+        {
+          "name": "Check Mode",
+          "slot": 26,
+          "defaultOption": "Has Any Key",
+          "options": ["Has Any Key", "Has All Keys"]
+        }
+      ]
+    },
+    "if_var:DictValueEquals": {
+      "tags": []
+    },
+    "if_var:ListSizeEquals": {
+      "tags": []
+    },
+    "if_var:ValueIsEmpty": {
+      "tags": []
+    },
+    "if_var:VarExists": {
+      "tags": []
+    },
+    "player_action:SpectateTarget": {
+      "tags": [
+        {
+          "name": "Ignore Formatting",
+          "slot": 26,
+          "defaultOption": "True",
+          "options": ["True", "False"]
+        }
+      ]
+    },
+    "player_action:SpectatorMode": {
+      "tags": []
+    },
+    "repeat: Range ": {
+      "tags": []
+    },
+    "repeat:ForEach": {
+      "tags": [
+        {
+          "name": "Allow List Changes",
+          "slot": 26,
+          "defaultOption": "True",
+          "options": ["True", "False (copy list)"]
+        }
+      ]
+    },
+    "repeat:ForEachEntry": {
+      "tags": []
+    },
+    "repeat:Multiple": {
+      "tags": []
+    },
+    "select_obj:EntityUUID": {
+      "tags": []
+    },
+    "select_obj:FilterCondition": {
+      "tags": []
+    },
+    "select_obj:LastEntity": {
+      "tags": []
+    },
+    "select_obj:PlayerName": {
+      "tags": []
+    },
+    "select_obj:Reset": {
+      "tags": []
+    },
+    "set_var:=": {
+      "tags": []
+    },
+    "set_var:AppendValue": {
+      "tags": []
+    },
+    "set_var:Base64Decode": {
+      "tags": [
+        {
+          "name": "Signed",
+          "slot": 26,
+          "defaultOption": "True",
+          "options": ["True", "False"]
+        }
+      ]
+    },
+    "set_var:CreateDict": {
+      "tags": []
+    },
+    "set_var:CreateList": {
+      "tags": []
+    },
+    "set_var:GetAllItemTags": {
+      "tags": []
+    },
+    "set_var:GetDictValue": {
+      "tags": []
+    },
+    "set_var:GetDictValues": {
+      "tags": []
+    },
+    "set_var:GetItemTag": {
+      "tags": []
+    },
+    "set_var:GetListValue": {
+      "tags": []
+    },
+    "set_var:GzipDecompress": {
+      "tags": [
+        {
+          "name": "Signed",
+          "slot": 26,
+          "defaultOption": "True",
+          "options": ["True", "False"]
+        }
+      ]
+    },
+    "set_var:ListLength": {
+      "tags": []
+    },
+    "set_var:ParseMiniMessage": {
+      "tags": [
+        {
+          "name": "Allowed Tags",
+          "slot": 26,
+          "defaultOption": "Style Only",
+          "options": ["Style Only", "Dynamic", "Full"]
+        },
+        {
+          "name": "Parse Legacy Color Codes",
+          "slot": 25,
+          "defaultOption": "False",
+          "options": ["True", "False"]
+        }
+      ]
+    },
+    "set_var:PopListValue": {
+      "tags": []
+    },
+    "set_var:PurgeVars": {
+      "tags": [
+        {
+          "name": "Match Requirement",
+          "slot": 25,
+          "defaultOption": "Full word(s) in name",
+          "options": ["Entire name", "Full word(s) in name", "Any part of name"]
+        },
+        {
+          "name": "Ignore Case",
+          "slot": 26,
+          "defaultOption": "False",
+          "options": ["True", "False"]
+        }
+      ]
+    },
+    "set_var:SetDictValue": {
+      "tags": []
+    },
+    "set_var:SetModelDataStrs": {
+      "tags": []
+    },
+    "set_var:ShiftAllDirections": {
+      "tags": []
+    },
+    "set_var:ShiftRotation": {
+      "tags": [
+        {
+          "name": "Rotation Axis",
+          "slot": 26,
+          "defaultOption": "Pitch",
+          "options": ["Pitch", "Yaw"]
+        }
+      ]
+    },
+    "set_var:StringToBytes": {
+      "tags": [
+        {
+          "name": "Signed",
+          "slot": 26,
+          "defaultOption": "True",
+          "options": ["True", "False"]
+        },
+        {
+          "name": "Charset",
+          "slot": 25,
+          "defaultOption": "UTF-8",
+          "options": ["UTF-8", "ASCII"]
+        }
+      ]
+    },
+    "process:dynamic": {
+      "tags": [
+        {
+          "name": "Is Hidden",
+          "slot": 26,
+          "options": ["True", "False"]
+        }
+      ]
+    },
+    "start_process:dynamic": {
+      "tags": [
+        {
+          "name": "Target Mode",
+          "slot": 26,
+          "options": [
+            "With current targets",
+            "With current selection",
+            "With no targets",
+            "For each in selection"
+          ]
+        },
+        {
+          "name": "Local Variables",
+          "slot": 25,
+          "options": ["Don't copy", "Copy", "Share"]
+        }
+      ]
+    },
+    "control:Wait": {
+      "tags": [
+        {
+          "name": "Time Unit",
+          "slot": 26,
+          "options": ["Ticks", "Seconds", "Minutes"]
+        }
+      ]
+    },
+    "control:StopRepeat": {
+      "tags": []
+    },
+    "control:End": {
+      "tags": []
+    },
+    "repeat:Forever": {
+      "tags": []
+    },
+    "set_var:+=": {
+      "tags": []
+    },
+    "if_var:<": {
+      "tags": []
+    },
+    "repeat:While": {
+      "tags": []
+    }
+  },
+  "gameValues": [
+    "Absorption Health",
+    "Active Block Transactions",
+    "Armor Items",
+    "Armor Points",
+    "Armor Toughness",
+    "Attached Leads",
+    "Attack Cooldown",
+    "Attack Cooldown Ticks",
+    "Attack Damage",
+    "Attack Speed",
+    "Body Yaw",
+    "CPU Usage",
+    "Click Dialog Event Button ID",
+    "Click Dialog Event Dialog ID",
+    "Close Inventory Event Cause",
+    "Combust Event Cause",
+    "Combust Event Duration",
+    "Current Health",
+    "Cursor Item",
+    "Damage Event Cause",
+    "Direction",
+    "Display Block Tags",
+    "Display Entity Item",
+    "Display Entity Left Rotation",
+    "Display Entity Right Rotation",
+    "Display Entity Scale",
+    "Display Entity Translation",
+    "Display Transformation Matrix",
+    "Edit Book Event New Book",
+    "Edit Book Event Old Book",
+    "Entity Height",
+    "Entity Item",
+    "Entity Type",
+    "Entity Width",
+    "Event Affected Blocks",
+    "Event Air Change",
+    "Event Block Location",
+    "Event Block Side",
+    "Event Bow Power",
+    "Event Clicked Slot Index",
+    "Event Clicked Slot Item",
+    "Event Clicked Slot New Item",
+    "Event Command",
+    "Event Command Arguments",
+    "Event Damage",
+    "Event Death Message ",
+    "Event Destination Block Location",
+    "Event Exhaustion",
+    "Event Explosion Affected Blocks",
+    "Event Fish Type",
+    "Event Heal Amount",
+    "Event Hit Type",
+    "Event Hotbar Slot",
+    "Event Item",
+    "Event Knockback",
+    "Event Message",
+    "Event New Held Slot",
+    "Event New Redstone Current Strength",
+    "Event New Vault State",
+    "Event Power",
+    "Event Redstone Current Strength",
+    "Event Sign Side",
+    "Event Sign Text",
+    "Event Transform Entities",
+    "Event Vault State",
+    "Exhaustion Event Cause",
+    "Experience Level",
+    "Experience Progress",
+    "Eye Location",
+    "Fall Distance",
+    "Fire Ticks",
+    "Fish Event Cause",
+    "Flight Speed",
+    "Food Exhaustion",
+    "Food Level",
+    "Food Saturation",
+    "Freeze Ticks",
+    "Full Inventory Items",
+    "Game Mode",
+    "Heal Event Cause",
+    "Held Slot",
+    "Hotbar Items",
+    "Inventory Event Click Type",
+    "Inventory Items",
+    "Inventory Menu Items",
+    "Invulnerability Ticks",
+    "Item Usage Progress",
+    "Knockback Event Cause",
+    "Lead Holder",
+    "Location",
+    "Main Hand",
+    "Main Hand Item",
+    "Maximum Health",
+    "Microseconds Since Startup",
+    "Midpoint Location",
+    "Name ",
+    "Off Hand Item",
+    "Open Inventory Title ",
+    "Particle Visibility Status",
+    "Passengers ",
+    "Pick Entity Result",
+    "Ping",
+    "Pitch",
+    "Player Count",
+    "Plot ID",
+    "Plot Name",
+    "Plot Player Names",
+    "Plot Player UUIDs",
+    "Plot Size",
+    "Pose",
+    "Potion Effects",
+    "Pressed Movement Keys",
+    "Product ID",
+    "Projectile Shooter UUID",
+    "Raw Event Damage",
+    "Remaining Air",
+    "Remaining Health",
+    "Saddle Item",
+    "Selection Size",
+    "Selection Target Names",
+    "Selection Target UUIDs",
+    "Server TPS",
+    "Spawn Location",
+    "Standing Block Location",
+    "Start Spectate Event Cause",
+    "Steer Forward Movement",
+    "Steer Sideways Movement",
+    "Target Block Face",
+    "Target Block Location",
+    "Target Block Side",
+    "Targeted Entity UUID",
+    "Teleport Event Cause",
+    "Teleport Location",
+    "Text Display Text",
+    "Ticks Since Startup",
+    "Timestamp",
+    "Trade Ingredients",
+    "Trade Result",
+    "Transform Event Cause",
+    "UUID",
+    "Upper Inventory Items",
+    "Vehicle",
+    "Velocity",
+    "Villager Trades",
+    "Walk Speed",
+    "Weather Type",
+    "X-Coordinate",
+    "Y-Coordinate",
+    "Yaw",
+    "Z-Coordinate"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "animated-diamondfire",
+  "title": "Animated DiamondFire",
+  "description": "Adds a DiamondFire target environment to Animated Java.",
+  "icon": "diamond",
+  "version": "1.0.0",
+  "min_blockbench_version": "5.2.3",
+  "variant": "desktop",
+  "main": "./dist/animated_diamondfire.js",
+  "type": "module",
+  "author": {
+    "name": "NineOfGaming",
+    "url": "https://github.com/NineOfGaming"
+  },
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "homepage": "https://github.com/NineOfGaming/Animated-DiamondFire#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NineOfGaming/Animated-DiamondFire.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NineOfGaming/Animated-DiamondFire/issues"
+  },
+  "tags": [
+    "DiamondFire",
+    "Minecraft: Java Edition",
+    "Animation",
+    "Display Entities"
+  ],
+  "scripts": {
+    "build": "bun scripts/build.ts",
+    "dev": "bun --watch --no-clear-screen scripts/build.ts --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:bundle": "bun scripts/smoke.ts",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "bun run format:check && bun run typecheck && bun run test && bun run build && bun run test:bundle"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "blockbench-types": "^5.0.0",
+    "esbuild": "^0.25.0",
+    "jsdom": "^26.0.0",
+    "prettier": "3.6.2",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  },
+  "dependencies": {
+    "book-and-quill": "1.1.0",
+    "codejar": "3.7.0",
+    "generic-stream": "3.0.1"
+  },
+  "packageManager": "bun@1.3.13"
+}
